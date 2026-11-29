@@ -1,0 +1,6 @@
+{
+  "name": "Patuh Terhadap Norma — MPI 3D Lab Maya",
+  "description": "Multimedia pembelajaran interaktif 3D berbasis STEM dan Laboratorium Maya untuk Pendidikan Pancasila Kelas VII SMP Kristen Aletheia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
